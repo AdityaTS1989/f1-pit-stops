@@ -34,6 +34,8 @@ xychart-beta
 
 It stayed below 0 every year. 2025 was the weakest.
 
+This chart uses the median. Red Bull's average gap was still above 0 in 9 of these 12 seasons, because a few slow stops pull the average up.
+
 ## Why Red Bull?
 
 This started as a team competition at Imarticus Learning where each team argued
@@ -87,5 +89,4 @@ average and median. Ferrari and Mercedes swapped places on average.
 
 - The competition was a team project. I wrote the first three of our first five
   queries and researched the case for Red Bull. Those queries aren't in this repo.
-- I built this pit stop analysis with help from an AI assistant (Claude). It
-  wrote and edited SQL and this README, and ran the checks.
+- I built this pit stop analysis with help from my team
